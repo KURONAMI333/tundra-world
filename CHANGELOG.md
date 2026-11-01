@@ -31,7 +31,8 @@ unchanged from 1.1.0.
   `min_clearance` 0, so a structure only generates where a solid block sits
   directly under its start position. It replaces an `isekai_api:y_in_range` from
   Y -64 to 320, which covered the whole world height and accepted every
-  candidate.
+  candidate. Strongholds are exempt (`isekai_api:always`), so the End stays
+  reachable.
 - `applies_to` names the `#minecraft:is_overworld` tag instead of the five biome
   keys, so a biome added to the world type later keeps the same sky and fog.
 

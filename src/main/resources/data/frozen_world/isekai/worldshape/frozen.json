@@ -35,5 +35,10 @@
     "sky_color": 12900326,
     "fog_color": 13623536
   },
-  "priority": 100
+  "priority": 100,
+  "structure_predicates": {
+    "minecraft:stronghold": {
+      "type": "isekai_api:always"
+    }
+  }
 }
