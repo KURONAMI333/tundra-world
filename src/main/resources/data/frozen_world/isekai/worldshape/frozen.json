@@ -35,6 +35,15 @@
     "sky_color": 12900326,
     "fog_color": 13623536
   },
+  "content_overrides": {
+    "block_overrides": {
+      "surface_top": {
+        "frozen_world:ice_sheet": {
+          "Name": "minecraft:packed_ice"
+        }
+      }
+    }
+  },
   "priority": 100,
   "structure_predicates": {
     "minecraft:stronghold": {
