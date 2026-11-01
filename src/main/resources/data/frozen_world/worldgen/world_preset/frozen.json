@@ -1,7 +1,7 @@
 {
   "dimensions": {
     "minecraft:overworld": {
-      "type": "minecraft:overworld",
+      "type": "frozen_world:frozen",
       "generator": {
         "type": "minecraft:noise",
         "biome_source": {
@@ -159,7 +159,7 @@
             }
           ]
         },
-        "settings": "minecraft:overworld"
+        "settings": "frozen_world:frozen"
       }
     },
     "minecraft:the_end": {

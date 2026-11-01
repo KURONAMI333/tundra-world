@@ -1,13 +1,22 @@
 # Tundra World
 
-Tundra World replaces the overworld with an all-frozen landscape of glaciers, ice spikes, snowfields, and frozen seas. It is built on Isekai API.
+Tundra World is a selectable world type that turns the overworld into an endless ice age: glaciers, ice spikes, snowfields, and frozen seas. It is built on Isekai API.
 
 ## Requirements
 
 - Minecraft 1.21.1 with NeoForge.
-- Isekai API 2.0.0 or newer, below 3.0.0, as required by the loader metadata.
+- Isekai API 3.0.0 or newer, below 4.0.0, as required by the loader metadata.
 
-Create a new world after installing the JARs. Tundra World replaces overworld terrain generation and cannot be combined with another mod that also replaces the overworld generator.
+Create a new world and pick **Tundra World** in the world type list. The vanilla world type stays untouched, so Tundra World can sit alongside other terrain mods and other Isekai world types. Worlds made by an earlier version keep their biomes and terrain almost unchanged.
+
+## How it works
+
+Tundra World ships only datapack JSON.
+
+- `data/frozen_world/worldgen/world_preset/frozen.json` is the world type shown in the create-world screen, with its own dimension type at `data/frozen_world/dimension_type/frozen.json` (vanilla overworld rules) and its own noise settings at `data/frozen_world/worldgen/noise_settings/frozen.json` (an exact copy of the vanilla overworld noise settings, so terrain is identical to 1.1.0).
+- The biome source is frozen-only: frozen ocean, snowy plains, ice spikes, snowy taiga, and frozen peaks by continentalness band.
+- `data/frozen_world/isekai/worldshape/frozen.json` is the worldshape, applied only to dimensions using the Tundra World dimension type (`required_dimension_types`), so a vanilla world in the same save is left alone.
+- The preset is merged into the vanilla `world_preset/normal` tag, which is what puts it in the create-world list.
 
 ## License
 
@@ -15,7 +24,7 @@ Create a new world after installing the JARs. Tundra World replaces overworld te
 
 ## Downloads and support
 
-Downloads: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/tundra-world) · [GitHub Releases](https://github.com/KURONAMI333/tundra-world/releases/tag/v1.0.0).
+Downloads: [CurseForge](https://www.curseforge.com/minecraft/mc-mods/tundra-world) · [GitHub Releases](https://github.com/KURONAMI333/tundra-world/releases/tag/v3.0.0).
 
 For bugs and questions, comment on the [CurseForge page](https://www.curseforge.com/minecraft/mc-mods/tundra-world) or DM [@kuronami333 on X](https://x.com/kuronami333).
 
