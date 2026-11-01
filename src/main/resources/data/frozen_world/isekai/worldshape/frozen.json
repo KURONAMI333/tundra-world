@@ -23,21 +23,17 @@
     "type": "isekai_api:identity"
   },
   "default_structure_predicate": {
-    "type": "isekai_api:y_in_range",
-    "min": -64,
-    "max": 320
+    "type": "isekai_api:solid_floor",
+    "min_clearance": 0
   },
-  "applies_to": [
-    "minecraft:frozen_ocean",
-    "minecraft:snowy_plains",
-    "minecraft:ice_spikes",
-    "minecraft:snowy_taiga",
-    "minecraft:frozen_peaks"
-  ],
+  "applies_to": {
+    "tags": [
+      "#minecraft:is_overworld"
+    ]
+  },
   "atmosphere": {
     "sky_color": 12900326,
-    "fog_color": 13623536,
-    "has_precipitation": true
+    "fog_color": 13623536
   },
   "priority": 100
 }

@@ -5,9 +5,8 @@ were development-only and not released.
 
 ## [3.0.0] - 2026-10-30
 
-Requires Isekai API 3.0.0. World generation is unchanged: the same frozen-only
-biomes, the same terrain as vanilla overworld (same noise settings), and the same
-sky and fog colors as 1.1.0.
+Requires Isekai API 3.0.0. Biomes, terrain, and the sky and fog colors are
+unchanged from 1.1.0.
 
 ### Changed
 - **Tundra World is now a world type, not an overworld replacement.** Create a
@@ -28,9 +27,18 @@ sky and fog colors as 1.1.0.
   `isekai_api:apply_worldshape_ref`. It applies only to dimensions using the
   Tundra World dimension type (`required_dimension_types`), so vanilla worlds are
   left alone.
+- The worldshape's default structure gate is now `isekai_api:solid_floor` with
+  `min_clearance` 0, so a structure only generates where a solid block sits
+  directly under its start position. It replaces an `isekai_api:y_in_range` from
+  Y -64 to 320, which covered the whole world height and accepted every
+  candidate.
+- `applies_to` names the `#minecraft:is_overworld` tag instead of the five biome
+  keys, so a biome added to the world type later keeps the same sky and fog.
 
 ### Removed
 - `data/minecraft/worldgen/world_preset/normal.json`
+- `atmosphere.has_precipitation` from the worldshape. It repeated the vanilla
+  value for each of the five biomes and changed nothing in game.
 
 ## [1.1.0] - 2026-08-05
 
