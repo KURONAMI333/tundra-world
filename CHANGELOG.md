@@ -16,6 +16,9 @@ unchanged from 1.1.0.
   blocks instead of the vanilla 192, so the open expanse stays readable without
   a hard edge at the render distance. The haze starts at 160 blocks, and each
   biome keeps its own fog colour.
+- **Large Biomes and Amplified variants.** The world type list also offers
+  Tundra World (Large Biomes) and Tundra World (Amplified), so the same frozen
+  biomes can be played at a wider scale or with taller terrain.
 
 ### Changed
 - **Tundra World is now a world type, not an overworld replacement.** Create a

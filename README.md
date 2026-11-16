@@ -7,7 +7,7 @@ Tundra World is a selectable world type that turns the overworld into an endless
 - Minecraft 1.21.1 with NeoForge.
 - Isekai API 3.0.0 or newer, below 4.0.0, as required by the loader metadata.
 
-Create a new world and pick **Tundra World** in the world type list. The vanilla world type stays untouched, so Tundra World can sit alongside other terrain mods and other Isekai world types. Worlds made by an earlier version keep their biomes and terrain almost unchanged.
+Create a new world and pick **Tundra World** in the world type list. **Tundra World (Large Biomes)** and **Tundra World (Amplified)** use the same frozen biomes with the vanilla large-biome scale or taller terrain. The vanilla world type stays untouched, so Tundra World can sit alongside other terrain mods and other Isekai world types. Worlds made by an earlier version keep their biomes and terrain almost unchanged.
 
 ## How it works
 
@@ -16,7 +16,7 @@ Tundra World ships only datapack JSON.
 - `data/frozen_world/worldgen/world_preset/frozen.json` is the world type shown in the create-world screen, with its own dimension type at `data/frozen_world/dimension_type/frozen.json` (vanilla overworld rules) and its own noise settings at `data/frozen_world/worldgen/noise_settings/frozen.json` (an exact copy of the vanilla overworld noise settings, so terrain is identical to 1.1.0).
 - The biome source is frozen-only: frozen ocean, snowy plains, ice spikes, snowy taiga, and frozen peaks by continentalness band.
 - `data/frozen_world/isekai/worldshape/frozen.json` is the worldshape, applied only to dimensions using the Tundra World dimension type (`required_dimension_types`), so a vanilla world in the same save is left alone. It reaches its biomes through the `#minecraft:is_overworld` tag, so any biome that ends up in the world type gets the same sky and fog. Structures generate only where a solid block sits directly beneath the structure's start position; strongholds are always allowed.
-- The preset is merged into the vanilla `world_preset/normal` tag, which is what puts it in the create-world list.
+- The preset is merged into the vanilla `world_preset/normal` tag, which is what puts it in the create-world list. The Large Biomes and Amplified presets copy the same biome source and differ only in their `generator.settings`.
 
 ## License
 

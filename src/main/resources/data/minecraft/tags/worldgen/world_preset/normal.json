@@ -1,5 +1,7 @@
 {
   "values": [
-    "frozen_world:frozen"
+    "frozen_world:frozen",
+    "frozen_world:frozen_large_biomes",
+    "frozen_world:frozen_amplified"
   ]
 }

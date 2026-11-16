@@ -1,4 +1,6 @@
 {
   "biome.frozen_world.ice_sheet": "Ice Sheet",
-  "generator.frozen_world.frozen": "Tundra World"
+  "generator.frozen_world.frozen": "Tundra World",
+  "generator.frozen_world.frozen_large_biomes": "Tundra World (Large Biomes)",
+  "generator.frozen_world.frozen_amplified": "Tundra World (Amplified)"
 }
