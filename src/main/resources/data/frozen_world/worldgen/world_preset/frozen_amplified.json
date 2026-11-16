@@ -354,7 +354,7 @@
             {"biome":"minecraft:deep_dark","parameters":{"temperature":[-1,-0.45],"humidity":[-1,1],"continentalness":[-1,1],"erosion":[-1,-0.375],"weirdness":[-1,1],"depth":[1.1,1.1],"offset":0}}
           ]
         },
-        "settings": "minecraft:amplified"
+        "settings": "frozen_world:frozen_amplified"
       }
     },
     "minecraft:the_end": {
