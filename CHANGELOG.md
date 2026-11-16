@@ -23,6 +23,10 @@ unchanged from 1.1.0.
   packed ice, roughly one per 70 by 70 blocks of ice sheet, each a few blocks
   deep. They leave the inland ice flat and open, but give the walk across it
   somewhere to stop, and the water does not freeze over.
+- **Erratic boulders on the ice sheet.** Grey andesite rocks now break through
+  the packed ice every 40 blocks or so, one or two blocks tall and a couple of
+  blocks wide. They give the crossing landmarks to steer by, and the sheet stops
+  reading as one continuous surface.
 
 ### Changed
 - **Tundra World is now a world type, not an overworld replacement.** Create a

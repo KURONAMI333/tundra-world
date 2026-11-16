@@ -39,7 +39,9 @@
       "minecraft:monster_room",
       "minecraft:monster_room_deep"
     ],
-    [],
+    [
+      "frozen_world:glacial_erratics"
+    ],
     [],
     [
       "minecraft:ore_dirt",
