@@ -27,10 +27,11 @@ unchanged from 1.1.0.
   the packed ice every 40 blocks or so, one or two blocks tall and a couple of
   blocks wide. They give the crossing landmarks to steer by, and the sheet stops
   reading as one continuous surface.
-- **Pine groves on the ice sheet.** Short pines now stand in small stands of two
-  to four, one stand every 150 blocks or so. Each trunk is five to seven blocks
-  tall with a single cone of needles, and they grow only out of the packed ice,
-  so the ice still reads as open country with a few places to shelter.
+- **Pine groves on the ice sheet.** Short pines now stand in small stands, three
+  or four together more often than not and a lone tree elsewhere, one stand per
+  150 by 150 blocks of ice sheet. Each trunk is five to seven blocks tall with a
+  single cone of needles, and they grow only out of the packed ice, so the ice
+  still reads as open country with a few places to shelter.
 
 ### Changed
 - **Tundra World is now a world type, not an overworld replacement.** Create a
