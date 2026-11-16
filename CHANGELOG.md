@@ -19,6 +19,10 @@ unchanged from 1.1.0.
 - **Large Biomes and Amplified variants.** The world type list also offers
   Tundra World (Large Biomes) and Tundra World (Amplified), so the same frozen
   biomes can be played at a wider scale or with taller terrain.
+- **Melt ponds in the ice sheet.** Shallow pools of open water now sit in the
+  packed ice, roughly one per 70 by 70 blocks of ice sheet, each a few blocks
+  deep. They leave the inland ice flat and open, but give the walk across it
+  somewhere to stop, and the water does not freeze over.
 
 ### Changed
 - **Tundra World is now a world type, not an overworld replacement.** Create a
