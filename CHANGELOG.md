@@ -9,6 +9,9 @@ Requires Isekai API 3.0.0. Biomes, terrain, and the sky and fog colors are
 unchanged from 1.1.0.
 
 ### Added
+- **Snow drifting over the ice sheet.** The ice sheet now has a light snowfall
+  effect that no vanilla cold biome carries, so the inland ice reads as living
+  weather rather than a still white plain.
 - **A fog that follows the ice.** The far ice now fades into a white haze at 480
   blocks instead of the vanilla 192, so the open expanse stays readable without
   a hard edge at the render distance. The haze starts at 160 blocks, and each
