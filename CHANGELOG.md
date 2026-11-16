@@ -5,10 +5,15 @@ were development-only and not released.
 
 ## [3.0.0] - 2026-10-30
 
-Requires Isekai API 3.0.0. Biomes, terrain, and the sky and fog colors are
-unchanged from 1.1.0.
+Requires Isekai API 3.0.0. The biome list is new (the full set of vanilla cold
+biomes plus the ice sheet), so worlds from 1.x do not carry over.
 
 ### Added
+- **The full set of cold biomes, and an ice sheet inland.** The world now
+  generates every vanilla cold biome (taiga, groves, snowy slopes, windswept
+  hills, frozen and jagged peaks, stony shores and the cave biomes, alongside the
+  five from 1.x), and the far-inland band becomes the ice sheet, Tundra World's
+  own biome: one continuous expanse of packed ice.
 - **Snow drifting over the ice sheet.** The ice sheet now has a light snowfall
   effect that no vanilla cold biome carries, so the inland ice reads as living
   weather rather than a still white plain.
@@ -38,14 +43,15 @@ unchanged from 1.1.0.
   new world with the vanilla world untouched, then pick **Tundra World** in the
   world type list. The vanilla `world_preset/normal` override is gone, so Tundra
   World no longer fights other terrain mods or other Isekai world types over
-  the same files. Worlds made by an earlier version keep their biomes and
-  terrain almost unchanged.
+  the same files. Worlds made by an earlier version keep their explored chunks,
+  but unvisited areas generate with the new biomes, so the boundary is a visible
+  seam. Play an old save on the version that created it.
 - The frozen preset moved to
-  `data/frozen_world/worldgen/world_preset/frozen.json` (same biome source),
+  `data/frozen_world/worldgen/world_preset/frozen.json`,
   with its own dimension type at `data/frozen_world/dimension_type/frozen.json`
   (vanilla overworld rules) and its own noise settings at
-  `data/frozen_world/worldgen/noise_settings/frozen.json` (an exact copy of the
-  vanilla overworld noise settings). The preset is merged into the vanilla
+  `data/frozen_world/worldgen/noise_settings/frozen.json` (the vanilla overworld
+  noise settings, with the worldshape's surface rule ahead of the vanilla one). The preset is merged into the vanilla
   `world_preset/normal` tag, which is what puts it in the create-world list.
 - The worldshape moved from the inline `apply_worldshape` biome modifier to
   `data/frozen_world/isekai/worldshape/frozen.json`, referenced by
