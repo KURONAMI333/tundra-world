@@ -22,8 +22,9 @@ biomes plus the ice sheet), so worlds from 1.x do not carry over.
   a hard edge at the render distance. The haze starts at 160 blocks, and each
   biome keeps its own fog colour.
 - **Large Biomes and Amplified variants.** The world type list also offers
-  Tundra World (Large Biomes) and Tundra World (Amplified), so the same frozen
-  biomes can be played at a wider scale or with taller terrain.
+  Tundra World (Large Biomes) and Tundra World (Amplified), with the same
+  packed-ice sheet, melt ponds, erratic boulders and pine groves as the standard
+  world, played at a wider biome scale or with taller terrain.
 - **Melt ponds in the ice sheet.** Shallow pools of open water now sit in the
   packed ice, roughly one per 70 by 70 blocks of ice sheet, each a few blocks
   deep. They leave the inland ice flat and open, but give the walk across it
