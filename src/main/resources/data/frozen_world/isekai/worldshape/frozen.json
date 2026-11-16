@@ -35,6 +35,10 @@
     "sky_color": 12900326,
     "fog_color": 13623536
   },
+  "client_atmosphere": {
+    "fog_near_distance": 160.0,
+    "fog_far_distance": 480.0
+  },
   "content_overrides": {
     "block_overrides": {
       "surface_top": {

@@ -8,6 +8,12 @@ were development-only and not released.
 Requires Isekai API 3.0.0. Biomes, terrain, and the sky and fog colors are
 unchanged from 1.1.0.
 
+### Added
+- **A fog that follows the ice.** The far ice now fades into a white haze at 480
+  blocks instead of the vanilla 192, so the open expanse stays readable without
+  a hard edge at the render distance. The haze starts at 160 blocks, and each
+  biome keeps its own fog colour.
+
 ### Changed
 - **Tundra World is now a world type, not an overworld replacement.** Create a
   new world with the vanilla world untouched, then pick **Tundra World** in the
