@@ -3,7 +3,7 @@
 All notable changes to Tundra World follow this file. Versions before 1.0.0
 were development-only and not released.
 
-## [3.0.0] - 2026-10-30
+## [3.0.0] — 2026-12-07
 
 Requires Isekai API 3.0.0. The biome list is new (the full set of vanilla cold
 biomes plus the ice sheet), so worlds from 1.x do not carry over.
